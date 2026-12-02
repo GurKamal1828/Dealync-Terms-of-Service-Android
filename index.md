@@ -1,10 +1,10 @@
-Welcome to Dealync, a smart platform by GoodPegg designed to help you add and share items with your customers and collaborate with your dealer friends. These Terms of Service ("Terms") outline your rights and responsibilities when using Dealync. By accessing our app and using any of its features, including subscriptions, you agree to be bound by these Terms. Please read them carefully.
+Welcome to Dealync, a smart platform by GoodPegg designed to help you add and share items with your customers. These Terms of Service ("Terms") outline your rights and responsibilities when using Dealync. By accessing our app and using any of its features, including subscriptions, you agree to be bound by these Terms. Please read them carefully.
 
 1. Subscription Terms
 
 1.1 Subscription Services
-Dealync offers an auto-renewable subscription at INR 10 for 3 months and then INR 269 per month.
-Subscribing unlocks the premium feature which allows users to add more than 2 items.
+Dealync offers dealers a 7 days trial plan to add upto 10 members and after that an auto-renewable subscription at INR 499 per month.
+Subscribing unlocks the premium feature which allows users to add upto 20 items.
 
 1.2 Billing and Auto-Renewal
 Payment will be charged to your Google ID account at the time of purchase confirmation.
