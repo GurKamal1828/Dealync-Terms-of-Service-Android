@@ -3,8 +3,7 @@ Welcome to Dealync, a smart platform by GoodPegg designed to help you add and sh
 1. Subscription Terms
 
 1.1 Subscription Services
-Dealync offers dealers a 7 days trial plan to add upto 10 vehicles and after that an auto-renewable subscription at INR 499 per month.
-Subscribing unlocks the premium feature which allows users to add upto 20 items.
+Dealync offers dealers a 7-day trial plan and after that an auto-renewable subscription at INR 499 per month which allows users to add upto 20 vehicles.
 
 1.2 Billing and Auto-Renewal
 Payment will be charged to your Google ID account at the time of purchase confirmation.
